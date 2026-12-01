@@ -1,1 +1,1 @@
-https://many-bennett-alert-afterwards.trycloudflare.com
+https://api.trycloudflare.com
